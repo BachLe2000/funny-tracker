@@ -121673,7 +121673,7 @@
     },
     "messages": {
       "quest_name": "Violent Night 2",
-      "game_title": "In Theatres December 4",
+      "game_title": "In Theatres Now",
       "game_publisher": "Universal Pictures"
     },
     "task_config_v2": {
@@ -121721,7 +121721,7 @@
     "cta_config": {
       "link": "https://www.violentnightmovie.ca/",
       "button_label": "Get Tickets",
-      "subtitle": "In Theatres December 4"
+      "subtitle": "In Theatres Now"
     }
   },
   "1573128124378390630": {
