@@ -113872,7 +113872,7 @@
   "1567667084823896205": {
     "config_version": 2,
     "starts_at": "2026-11-09T19:00:00+00:00",
-    "expires_at": "2026-12-01T07:59:00+00:00",
+    "expires_at": "2026-11-30T07:59:00+00:00",
     "features": [
       44,
       15
@@ -113883,10 +113883,9 @@
       "name": "Discord"
     },
     "assets": {
-      "hero": "quests/1567667084823896205/1567669680771170374.jpg",
-      "quest_bar_hero_blurhash": "U9UJMoYwlod5d4iH801lv2U=",
-      "quest_bar_hero": "quests/1567667084823896205/1567669680771170374.jpg",
-      "quest_bar_hero_video": "quests/1567667084823896205/1567672453705109564.mp4",
+      "hero": "quests/1567667084823896205/1574973917750108170.jpg",
+      "quest_bar_hero_blurhash": "WXoGHIL2x5c3ipeoiob3Kdb7UQ==",
+      "quest_bar_hero": "quests/1567667084823896205/1574973917750108170.jpg",
       "game_tile": "PLACEHOLDER",
       "logotype": "PLACEHOLDER",
       "game_tile_light": "quests/1547370886645026876/1547372640371613696.png",
@@ -113899,33 +113898,33 @@
       "secondary": "#000000"
     },
     "messages": {
-      "quest_name": "FanDuel Everywhere",
-      "game_title": "FanDuel Everywhere",
+      "quest_name": "FanDuelsGiving",
+      "game_title": "FanDuelsGiving",
       "game_publisher": "FanDuel"
     },
     "task_config_v2": {
       "tasks": {
         "WATCH_VIDEO": {
           "type": "WATCH_VIDEO",
-          "target": 17,
+          "target": 42,
           "assets": {
             "video": {
-              "url": "quests/1567667084823896205/1567669987945087057_1080.mp4",
+              "url": "quests/1567667084823896205/1574951237982355526_1080.mp4",
               "width": 1920,
               "height": 1080,
-              "thumbnail": "quests/1547370886645026876/1547372361232285696.jpg"
+              "thumbnail": "quests/1567667084823896205/1574973917750108170.jpg"
             },
             "video_low_res": {
-              "url": "quests/1567667084823896205/1567669987945087057_720.mp4",
+              "url": "quests/1567667084823896205/1574951237982355526_720.mp4",
               "width": 1920,
               "height": 1080,
-              "thumbnail": "quests/1547370886645026876/1547372361232285696.jpg"
+              "thumbnail": "quests/1567667084823896205/1574973917750108170.jpg"
             },
             "video_hls": {
-              "url": "quests/1567667084823896205/1567669987945087057.m3u8",
+              "url": "quests/1567667084823896205/1574951237982355526.m3u8",
               "width": 1920,
               "height": 1080,
-              "thumbnail": "quests/1547370886645026876/1547372361232285696.jpg"
+              "thumbnail": "quests/1567667084823896205/1574973917750108170.jpg"
             }
           },
           "messages": {
@@ -113934,25 +113933,25 @@
         },
         "WATCH_VIDEO_ON_MOBILE": {
           "type": "WATCH_VIDEO_ON_MOBILE",
-          "target": 17,
+          "target": 42,
           "assets": {
             "video": {
-              "url": "quests/1567667084823896205/1567669987936698559_1080.mp4",
+              "url": "quests/1567667084823896205/1574971930811826176_1080.mp4",
               "width": 1080,
               "height": 1920,
-              "thumbnail": "quests/1547370886645026876/1547372361232285696.jpg"
+              "thumbnail": "quests/1567667084823896205/1574973917750108170.jpg"
             },
             "video_low_res": {
-              "url": "quests/1567667084823896205/1567669987936698559_720.mp4",
+              "url": "quests/1567667084823896205/1574971930811826176_720.mp4",
               "width": 1080,
               "height": 1920,
-              "thumbnail": "quests/1547370886645026876/1547372361232285696.jpg"
+              "thumbnail": "quests/1567667084823896205/1574973917750108170.jpg"
             },
             "video_hls": {
-              "url": "quests/1567667084823896205/1567669987936698559.m3u8",
+              "url": "quests/1567667084823896205/1574971930811826176.m3u8",
               "width": 1080,
               "height": 1920,
-              "thumbnail": "quests/1547370886645026876/1547372361232285696.jpg"
+              "thumbnail": "quests/1567667084823896205/1574973917750108170.jpg"
             }
           },
           "messages": {
@@ -113979,7 +113978,7 @@
           "premium_orb_quantity": null
         }
       ],
-      "rewards_expire_at": "2026-12-31T07:59:00+00:00",
+      "rewards_expire_at": "2026-12-30T07:59:00+00:00",
       "platforms": [
         0
       ]
@@ -113994,7 +113993,7 @@
   "1567671337126858953": {
     "config_version": 2,
     "starts_at": "2026-11-09T19:00:00+00:00",
-    "expires_at": "2026-12-01T07:59:00+00:00",
+    "expires_at": "2026-11-30T07:59:00+00:00",
     "features": [
       44,
       15
@@ -114005,10 +114004,9 @@
       "name": "Discord"
     },
     "assets": {
-      "hero": "quests/1567671337126858953/1567671827772350595.jpg",
-      "quest_bar_hero_blurhash": "U9UJMoYwlod5d4iH801lv2U=",
-      "quest_bar_hero": "quests/1567671337126858953/1567671827772350595.jpg",
-      "quest_bar_hero_video": "quests/1567671337126858953/1567672596198203475.mp4",
+      "hero": "quests/1567671337126858953/1574974502117572700.jpg",
+      "quest_bar_hero_blurhash": "WXoGHIL2x5c3ipeoiob3Kdb7UQ==",
+      "quest_bar_hero": "quests/1567671337126858953/1574974502117572700.jpg",
       "game_tile": "PLACEHOLDER",
       "logotype": "PLACEHOLDER",
       "game_tile_light": "quests/1547370886645026876/1547372640371613696.png",
@@ -114021,33 +114019,33 @@
       "secondary": "#000000"
     },
     "messages": {
-      "quest_name": "FanDuel Everywhere",
-      "game_title": "FanDuel Everywhere",
+      "quest_name": "FanDuelsGiving",
+      "game_title": "FanDuelsGiving",
       "game_publisher": "FanDuel"
     },
     "task_config_v2": {
       "tasks": {
         "WATCH_VIDEO": {
           "type": "WATCH_VIDEO",
-          "target": 17,
+          "target": 42,
           "assets": {
             "video": {
-              "url": "quests/1567671337126858953/1567671921448063116_1080.mp4",
+              "url": "quests/1567671337126858953/1574951181409587310_1080.mp4",
               "width": 1920,
               "height": 1080,
-              "thumbnail": "quests/1547370886645026876/1547372361232285696.jpg"
+              "thumbnail": "quests/1567671337126858953/1574974502117572700.jpg"
             },
             "video_low_res": {
-              "url": "quests/1567671337126858953/1567671921448063116_720.mp4",
+              "url": "quests/1567671337126858953/1574951181409587310_720.mp4",
               "width": 1920,
               "height": 1080,
-              "thumbnail": "quests/1547370886645026876/1547372361232285696.jpg"
+              "thumbnail": "quests/1567671337126858953/1574974502117572700.jpg"
             },
             "video_hls": {
-              "url": "quests/1567671337126858953/1567671921448063116.m3u8",
+              "url": "quests/1567671337126858953/1574951181409587310.m3u8",
               "width": 1920,
               "height": 1080,
-              "thumbnail": "quests/1547370886645026876/1547372361232285696.jpg"
+              "thumbnail": "quests/1567671337126858953/1574974502117572700.jpg"
             }
           },
           "messages": {
@@ -114056,25 +114054,25 @@
         },
         "WATCH_VIDEO_ON_MOBILE": {
           "type": "WATCH_VIDEO_ON_MOBILE",
-          "target": 17,
+          "target": 42,
           "assets": {
             "video": {
-              "url": "quests/1567671337126858953/1567671921523560478_1080.mp4",
+              "url": "quests/1567671337126858953/1574971725542596629_1080.mp4",
               "width": 1080,
               "height": 1920,
-              "thumbnail": "quests/1547370886645026876/1547372361232285696.jpg"
+              "thumbnail": "quests/1567671337126858953/1574974502117572700.jpg"
             },
             "video_low_res": {
-              "url": "quests/1567671337126858953/1567671921523560478_720.mp4",
+              "url": "quests/1567671337126858953/1574971725542596629_720.mp4",
               "width": 1080,
               "height": 1920,
-              "thumbnail": "quests/1547370886645026876/1547372361232285696.jpg"
+              "thumbnail": "quests/1567671337126858953/1574974502117572700.jpg"
             },
             "video_hls": {
-              "url": "quests/1567671337126858953/1567671921523560478.m3u8",
+              "url": "quests/1567671337126858953/1574971725542596629.m3u8",
               "width": 1080,
               "height": 1920,
-              "thumbnail": "quests/1547370886645026876/1547372361232285696.jpg"
+              "thumbnail": "quests/1567671337126858953/1574974502117572700.jpg"
             }
           },
           "messages": {
@@ -114101,7 +114099,7 @@
           "premium_orb_quantity": null
         }
       ],
-      "rewards_expire_at": "2026-12-31T07:59:00+00:00",
+      "rewards_expire_at": "2026-12-30T07:59:00+00:00",
       "platforms": [
         0
       ]
