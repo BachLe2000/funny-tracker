@@ -127318,7 +127318,7 @@
       15
     ],
     "application": {
-      "link": "https://discord.gg/dunemovie",
+      "link": "https://www.dunemovie.com/tickets/",
       "id": "1576901211469119488",
       "name": "[Prod] Sahara Part 2"
     },
@@ -127386,8 +127386,8 @@
     },
     "share_policy": "shareable_everywhere",
     "cta_config": {
-      "link": "https://discord.gg/dunemovie",
-      "button_label": "Join Server",
+      "link": "https://www.dunemovie.com/tickets/",
+      "button_label": "Get Tickets",
       "subtitle": "Only in Theaters 12.18 Filmed for IMAX"
     }
   },
