@@ -131370,7 +131370,7 @@
       15
     ],
     "application": {
-      "link": "https://reanimal.thqnordic.com/#order",
+      "link": "https://thqn.link/reanimal-red-flags_g5iif9",
       "id": "545364944258990091",
       "name": "Discord"
     },
@@ -131479,8 +131479,209 @@
     },
     "share_policy": "shareable_everywhere",
     "cta_config": {
-      "link": "https://reanimal.thqnordic.com/#order",
+      "link": "https://thqn.link/reanimal-red-flags_g5iif9",
       "button_label": "Buy Now"
+    }
+  },
+  "1580249693173063741": {
+    "id": "1580249693173063741",
+    "config_version": 2,
+    "starts_at": "2026-12-15T17:00:00+00:00",
+    "expires_at": "2026-12-22T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://app.adjust.com/20nmb944?redirect=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F1449850%2FYuGiOh_Master_Duel%2F",
+      "id": "1140238527980916757",
+      "name": "Yu-Gi-Oh!  Master Duel"
+    },
+    "assets": {
+      "hero": "quests/1580249693173063741/1580255953746399242.jpg",
+      "hero_video": "quests/1580249693173063741/1580255981215023195_720.mp4",
+      "quest_bar_hero_blurhash": "VVcKDIYDV4p6hpeRiZYxXwJoJw==",
+      "quest_bar_hero": "quests/1580249693173063741/1580255658329243768.jpg",
+      "quest_bar_hero_video": "quests/1580249693173063741/1580255788679569438_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1580249693173063741/1580255488241836042.png",
+      "game_tile_dark": "quests/1580249693173063741/1580255488241836042.png",
+      "logotype_light": "quests/1580249693173063741/1580557952383983686.png",
+      "logotype_dark": "quests/1580249693173063741/1580557952383983686.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Yu-Gi-Oh! - Dark Burning Attack",
+      "game_title": "Yu-Gi-Oh! MASTER DUEL",
+      "game_publisher": "Konami Digital Entertainment"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1140238527980916757"
+            }
+          ]
+        },
+        "PLAY_ON_XBOX": {
+          "type": "PLAY_ON_XBOX",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1140238527980916757"
+            }
+          ],
+          "external_ids": []
+        },
+        "PLAY_ON_PLAYSTATION": {
+          "type": "PLAY_ON_PLAYSTATION",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1140238527980916757"
+            }
+          ],
+          "external_ids": []
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 3,
+          "sku_id": "1581073039221723307",
+          "asset": "quests/1580249693173063741/1581073211800686622.mp4",
+          "asset_video": null,
+          "messages": {
+            "name": "Dark Burning Attack Avatar Decoration",
+            "name_with_article": "a Dark Burning Attack Avatar Decoration",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "expires_at": "2027-02-21T01:00:00+00:00",
+          "expires_at_premium": null,
+          "expiration_mode": 3
+        }
+      ],
+      "rewards_expire_at": "2027-01-21T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://app.adjust.com/20nmb944?redirect=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F1449850%2FYuGiOh_Master_Duel%2F",
+      "button_label": "Play Now"
+    }
+  },
+  "1582404952922394685": {
+    "id": "1582404952922394685",
+    "config_version": 2,
+    "starts_at": "2026-12-15T19:00:00+00:00",
+    "expires_at": "2026-12-31T17:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://www.hero-wars-alliance.com/",
+      "id": "545364944258990091",
+      "name": "Discord"
+    },
+    "assets": {
+      "hero": "quests/1582404952922394685/1582406492253069474.jpg",
+      "hero_video": "quests/1582404952922394685/1582406492311781686.mp4",
+      "quest_bar_hero_blurhash": "SAgKEoIIyDd2eId4CHiXkHc=",
+      "quest_bar_hero": "quests/1582404952922394685/1582406492307324968.jpg",
+      "quest_bar_hero_video": "quests/1582404952922394685/1582406492265513010.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1582404952922394685/1582406492307595264.png",
+      "game_tile_dark": "quests/1582404952922394685/1582406492307595264.png",
+      "logotype_light": "quests/1582404952922394685/1582406492185821415.png",
+      "logotype_dark": "quests/1582404952922394685/1582406492185821415.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Hero Wars: Alliance Mobile",
+      "game_title": "Hero Wars: Alliance Mobile",
+      "game_publisher": "Nexters"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "WATCH_VIDEO_ON_MOBILE": {
+          "type": "WATCH_VIDEO_ON_MOBILE",
+          "target": 59,
+          "assets": {
+            "video": {
+              "url": "quests/1582404952922394685/1582406843123241121_1080.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1582404952922394685/1582407784971116656.png"
+            },
+            "video_low_res": {
+              "url": "quests/1582404952922394685/1582406843123241121_720.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1582404952922394685/1582407784971116656.png"
+            },
+            "video_hls": {
+              "url": "quests/1582404952922394685/1582406843123241121.m3u8",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1582404952922394685/1582407784971116656.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "200 Orbs",
+            "name_with_article": "200 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 200,
+          "premium_orb_quantity": 240
+        }
+      ],
+      "rewards_expire_at": "2027-01-30T17:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "android": {
+        "android_app_id": "com.nexters.herowars"
+      },
+      "ios": {
+        "ios_app_id": "1158967485"
+      },
+      "link": "https://www.hero-wars-alliance.com/",
+      "button_label": "Install"
     }
   }
 }
