@@ -132896,7 +132896,7 @@
       15
     ],
     "application": {
-      "link": "https://lostorder.global/?utm_source=discord.com&utm_medium=display&utm_campaign=discord_01",
+      "link": "https://store.steampowered.com/app/2467240/",
       "id": "545364944258990091",
       "name": "Discord"
     },
@@ -133003,7 +133003,7 @@
     },
     "share_policy": "shareable_everywhere",
     "cta_config": {
-      "link": "https://lostorder.global/?utm_source=discord.com&utm_medium=display&utm_campaign=discord_01",
+      "link": "https://store.steampowered.com/app/2467240/",
       "button_label": "Wishlist Now",
       "subtitle": "Wishlist now on Steam"
     }
@@ -133486,7 +133486,7 @@
     },
     "messages": {
       "quest_name": "Werwulf",
-      "game_title": "Only In Theaters Christmas Day",
+      "game_title": "Now Playing Only In Theaters",
       "game_publisher": "Focus Features"
     },
     "task_config_v2": {
@@ -133499,19 +133499,19 @@
               "url": "quests/1552792451532587018/1582535051999182889_1080.mp4",
               "width": 1920,
               "height": 1080,
-              "thumbnail": "quests/1552792451532587018/1582535007942090924.jpg"
+              "thumbnail": "quests/1552792451532587018/1585664430610452511.jpg"
             },
             "video_low_res": {
               "url": "quests/1552792451532587018/1582535051999182889_720.mp4",
               "width": 1920,
               "height": 1080,
-              "thumbnail": "quests/1552792451532587018/1582535007942090924.jpg"
+              "thumbnail": "quests/1552792451532587018/1585664430610452511.jpg"
             },
             "video_hls": {
               "url": "quests/1552792451532587018/1582535051999182889.m3u8",
               "width": 1920,
               "height": 1080,
-              "thumbnail": "quests/1552792451532587018/1582535007942090924.jpg"
+              "thumbnail": "quests/1552792451532587018/1585664430610452511.jpg"
             }
           },
           "messages": {
@@ -133574,7 +133574,7 @@
     "cta_config": {
       "link": "https://www.focusfeatures.com/werwulf",
       "button_label": "Get Tickets",
-      "subtitle": "Only In Theaters Christmas Day"
+      "subtitle": "Now Playing Only In Theaters"
     }
   },
   "1570910455390666793": {
@@ -133959,7 +133959,7 @@
     },
     "messages": {
       "quest_name": "Werwulf",
-      "game_title": "Only In Theatres Christmas Day",
+      "game_title": "Now Playing Only In Theatres",
       "game_publisher": "Focus Features"
     },
     "task_config_v2": {
@@ -133972,19 +133972,19 @@
               "url": "quests/1557484045179428934/1582530845586235503_1080.mp4",
               "width": 1920,
               "height": 1080,
-              "thumbnail": "quests/1557484045179428934/1582526142341193849.jpg"
+              "thumbnail": "quests/1557484045179428934/1585664654334763118.jpg"
             },
             "video_low_res": {
               "url": "quests/1557484045179428934/1582530845586235503_720.mp4",
               "width": 1920,
               "height": 1080,
-              "thumbnail": "quests/1557484045179428934/1582526142341193849.jpg"
+              "thumbnail": "quests/1557484045179428934/1585664654334763118.jpg"
             },
             "video_hls": {
               "url": "quests/1557484045179428934/1582530845586235503.m3u8",
               "width": 1920,
               "height": 1080,
-              "thumbnail": "quests/1557484045179428934/1582526142341193849.jpg"
+              "thumbnail": "quests/1557484045179428934/1585664654334763118.jpg"
             }
           },
           "messages": {
@@ -134047,7 +134047,7 @@
     "cta_config": {
       "link": "https://www.werwulfmovie.ca/",
       "button_label": "Get Tickets",
-      "subtitle": "Only In Theatres Christmas Day"
+      "subtitle": "Now Playing Only In Theaters"
     }
   },
   "1570873904874917960": {
@@ -136083,7 +136083,7 @@
     },
     "messages": {
       "quest_name": "Werwulf",
-      "game_title": "In Theaters Christmas Day",
+      "game_title": "Now Playing Only In Theaters",
       "game_publisher": "Focus Features"
     },
     "task_config_v2": {
@@ -136131,7 +136131,7 @@
     "cta_config": {
       "link": "https://www.focusfeatures.com/werwulf",
       "button_label": "Get Tickets",
-      "subtitle": "In Theaters Christmas Day"
+      "subtitle": "Now Playing Only In Theaters"
     }
   },
   "1554262431755272213": {
@@ -136662,7 +136662,7 @@
     },
     "messages": {
       "quest_name": "Werwulf",
-      "game_title": "In Theatres Christmas Day",
+      "game_title": "Now Playing Only In Theaters",
       "game_publisher": "Focus Features"
     },
     "task_config_v2": {
@@ -136710,7 +136710,7 @@
     "cta_config": {
       "link": "https://www.werwulfmovie.ca/",
       "button_label": "Get Tickets",
-      "subtitle": "In Theatres Christmas Day"
+      "subtitle": "Now Playing Only In Theaters"
     }
   },
   "1584628898098843690": {
